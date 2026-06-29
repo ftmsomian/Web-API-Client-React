@@ -1,0 +1,109 @@
+{
+  "id": "ssuk7ce7a2fmqatz6gh",
+  "name": "test",
+  "requests": [
+    {
+      "id": "fc06c9lw9zmmqau3ag9",
+      "name": "post method",
+      "method": "POST",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "params": [],
+      "headers": [],
+      "body": "{\n  \"title\": \"تست\",\n  \"body\": \"محتوا\",\n  \"userId\": 1\n}",
+      "bodyType": "json"
+    },
+    {
+      "id": "njnvccs7rccmqau61ee",
+      "name": "get method",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/users",
+      "params": [],
+      "headers": [],
+      "body": "",
+      "bodyType": "raw"
+    },
+    {
+      "id": "dg0mmzybhdumqauc333",
+      "name": "get with param",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts?_limit=5&_page=1",
+      "params": [
+        {
+          "id": "wwnr5asy57mqaub01f",
+          "key": "_limit",
+          "value": "5",
+          "enabled": true
+        },
+        {
+          "id": "b17zedlzn5kmqaubeq8",
+          "key": "_page",
+          "value": "1",
+          "enabled": true
+        }
+      ],
+      "headers": [],
+      "body": "",
+      "bodyType": "raw"
+    },
+    {
+      "id": "md110f09crmqauftu4",
+      "name": "get with header",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "params": [],
+      "headers": [
+        {
+          "id": "400v4qpivfdmqaud3zj",
+          "key": "X-Custom-Header",
+          "value": "hello-world",
+          "enabled": true
+        },
+        {
+          "id": "5qgmthki22emqaudrrz",
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": "",
+      "bodyType": "raw"
+    },
+    {
+      "id": "t8kcix0ewiamqauiver",
+      "name": "put method",
+      "method": "PUT",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "params": [],
+      "headers": [],
+      "body": "{\n  \"id\": 1,\n  \"title\": \"عنوان جدید\",\n  \"body\": \"متن جدید\",\n  \"userId\": 1\n}",
+      "bodyType": "json"
+    },
+    {
+      "id": "eapaghaynmmqaujmwt",
+      "name": "delete method",
+      "method": "DELETE",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "params": [],
+      "headers": [],
+      "body": "",
+      "bodyType": "raw"
+    },
+    {
+      "id": "wvnjoq052ufmqauko75",
+      "name": "post with header",
+      "method": "POST",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "params": [],
+      "headers": [
+        {
+          "id": "u7bk3nuwtemqaugvw3",
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": "{\n  \"username\": \"ali\",\n  \"email\": \"ali@example.com\",\n  \"age\": 25\n}",
+      "bodyType": "json"
+    }
+  ]
+}
